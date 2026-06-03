@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sinha's btechguide.in - Find Your Dream B.Tech College, Compare Fees & Placements</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Comprehensive B.Tech college comparison portal. Compare fees, placement packages, campus facilities, JEE Main / BITSAT entrance guides, and read authentic student reviews.">
+  <meta name="keywords" content="B.Tech colleges, engineering colleges, compare colleges, college fees, placements, JEE Main, BITSAT, college reviews, IIT, NIT, IIIT">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://btechguide.in/">
+  <meta property="og:title" content="Sinha's btechguide.in - Find Your Dream B.Tech College">
+  <meta property="og:description" content="Compare B.Tech colleges on fees, packages, and campus life. Access entrance exam guides and verified student reviews.">
+  <meta property="og:image" content="https://btechguide.in/assets/og-image.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header class="main-header" id="site-header">
+    <div class="header-container">
+      <a href="#home" class="logo" id="brand-logo">
+        <i data-lucide="graduation-cap" class="logo-icon"></i>
+        <span>Sinha's btech<span>guide</span>.in</span>
+      </a>
+      
+      <button class="mobile-nav-toggle" id="menu-btn" aria-label="Toggle navigation">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="nav-menu" id="nav-links">
+        <a href="#home" class="nav-link active" id="link-home">Home</a>
+        <a href="#colleges" class="nav-link" id="link-colleges">Colleges</a>
+        <a href="#compare" class="nav-link" id="link-compare">Compare</a>
+        <a href="#reviews" class="nav-link" id="link-reviews">Reviews</a>
+        <a href="#exams" class="nav-link" id="link-exams">Exams Guide</a>
+        <a href="#about" class="nav-link" id="link-about">About Us</a>
+        <a href="#contact" class="nav-link" id="link-contact">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark/light theme">
+          <i data-lucide="moon" class="theme-icon-dark"></i>
+          <i data-lucide="sun" class="theme-icon-light"></i>
+        </button>
+        <a href="#compare" class="cta-btn" id="compare-cta">Compare Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Areas (SPA Sections) -->
+  <main id="main-content">
+    
+    <!-- 1. HOME SECTION -->
+    <section id="section-home" class="spa-section active">
+      <!-- Hero Banner -->
+      <div class="hero-container">
+        <div class="hero-content">
+          <span class="hero-badge">Expert College Guidance 2026-2027</span>
+          <h1 class="hero-title">Find Your Dream <span class="gradient-text">B.Tech College</span></h1>
+          <p class="hero-subtitle">Your comprehensive, independent guide to comparing engineering college fees, placement packages, campus reviews, and entrance exams in India.</p>
+          
+          <!-- Search Box -->
+          <div class="search-wrapper">
+            <div class="search-bar">
+              <i data-lucide="search" class="search-icon"></i>
+              <input type="text" id="hero-search" placeholder="Search IITs, NITs, exams (e.g. JEE Main, BITS Pilani)..." autocomplete="off">
+              <button class="search-btn" id="search-action-btn">Search</button>
+            </div>
+            <!-- Autocomplete suggestions -->
+            <div class="search-suggestions" id="search-results-menu" style="display: none;"></div>
+          </div>
+
+          <!-- Quick tags -->
+          <div class="quick-tags">
+            <span class="tag-label">Popular Searches:</span>
+            <button class="quick-tag" data-tag="IIT">IITs</button>
+            <button class="quick-tag" data-tag="NIT">NITs</button>
+            <button class="quick-tag" data-tag="high-placement">Best Placements</button>
+            <button class="quick-tag" data-tag="low-fee">Low Fees</button>
+            <button class="quick-tag" data-tag="bits-pilani">BITS Pilani</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trust Badges / Quick Stats -->
+      <div class="stats-bar-wrapper">
+        <div class="stats-bar">
+          <div class="stat-item">
+            <h3 class="stat-number">10+</h3>
+            <p class="stat-desc">Top Engineering Colleges Listed</p>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <h3 class="stat-number">30 LPA+</h3>
+            <p class="stat-desc">Highest Average Packages</p>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <h3 class="stat-number">100%</h3>
+            <p class="stat-desc">Verified Student Placement Data</p>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <h3 class="stat-number">Free</h3>
+            <p class="stat-desc">Admission Comparison Tools</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Services / Highlights -->
+      <div class="section-container">
+        <h2 class="section-title text-center">How We Help You Choose</h2>
+        <p class="section-subtitle text-center">We aggregate and verify academic data to save you hours of research.</p>
+        
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper blue">
+              <i data-lucide="shield-check"></i>
+            </div>
+            <h3>Verified Statistics</h3>
+            <p>We source average packages, NIRF rankings, and fees directly from audited placement reports and college senates.</p>
+            <a href="#colleges" class="card-link">View College Directory <i data-lucide="arrow-right"></i></a>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper cyan">
+              <i data-lucide="git-compare"></i>
+            </div>
+            <h3>Side-by-Side Comparison</h3>
+            <p>Add up to 3 colleges to compare their academic credit systems, actual hostel facilities, fee tiers, and recruiters.</p>
+            <a href="#compare" class="card-link">Start Comparing <i data-lucide="arrow-right"></i></a>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper indigo">
+              <i data-lucide="message-square-text"></i>
+            </div>
+            <h3>Authentic Peer Reviews</h3>
+            <p>Read what actual engineering students say about the campus workload, labs, social life, and hostel mess.</p>
+            <a href="#reviews" class="card-link">Read Reviews <i data-lucide="arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Exam Alert Dashboard -->
+      <div class="home-exams-highlight">
+        <div class="section-container">
+          <div class="exam-banner-layout">
+            <div class="exam-banner-text">
+              <h2>Upcoming Engineering Entrance Exams</h2>
+              <p>Keep track of registrations, deadlines, and dates for JEE Main, JEE Advanced, and BITSAT.</p>
+              <a href="#exams" class="accent-btn">View Exam Guide & Timelines</a>
+            </div>
+            <div class="exam-mini-list" id="mini-exams-container">
+              <!-- Rendered dynamically by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. COLLEGES SECTION -->
+    <section id="section-colleges" class="spa-section">
+      <div class="section-container">
+        <h1 class="section-title">Top Engineering Colleges List</h1>
+        <p class="section-subtitle">Search, filter, and compare the premier B.Tech institutes across India.</p>
+
+        <!-- Dynamic Filter Panel -->
+        <div class="filter-panel">
+          <div class="filter-row main-filters">
+            <div class="filter-group search-filter">
+              <label for="college-search-input">Search College</label>
+              <div class="input-icon-wrapper">
+                <i data-lucide="search" class="field-icon"></i>
+                <input type="text" id="college-search-input" placeholder="Search by name or city...">
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <label for="college-state-select">Select State</label>
+              <select id="college-state-select" style="color: var(--text-main);">
+                <option value="all">All States</option>
+                <option value="Andhra Pradesh">Andhra Pradesh</option>
+                <option value="Assam">Assam</option>
+                <option value="Bihar">Bihar</option>
+                <option value="Chhattisgarh">Chhattisgarh</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Goa">Goa</option>
+                <option value="Gujarat">Gujarat</option>
+                <option value="Haryana">Haryana</option>
+                <option value="Himachal Pradesh">Himachal Pradesh</option>
+                <option value="Jammu & Kashmir">Jammu & Kashmir</option>
+                <option value="Jharkhand">Jharkhand</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Kerala">Kerala</option>
+                <option value="Madhya Pradesh">Madhya Pradesh</option>
+                <option value="Maharashtra">Maharashtra</option>
+                <option value="Odisha">Odisha</option>
+                <option value="Punjab">Punjab</option>
+                <option value="Rajasthan">Rajasthan</option>
+                <option value="Tamil Nadu">Tamil Nadu</option>
+                <option value="Telangana">Telangana</option>
+                <option value="Uttarakhand">Uttarakhand</option>
+                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                <option value="West Bengal">West Bengal</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="college-type-select">College Type</label>
+              <select id="college-type-select">
+                <option value="all">All Types</option>
+                <option value="IIT">IITs</option>
+                <option value="NIT">NITs</option>
+                <option value="IIIT">IIITs</option>
+                <option value="Private">Private Universities</option>
+                <option value="State Government">State Government Colleges</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="college-fee-select">Max Annual Fees</label>
+              <select id="college-fee-select">
+                <option value="all">Any Fee</option>
+                <option value="150000">Under ₹1.5 Lakhs</option>
+                <option value="250000">Under ₹2.5 Lakhs</option>
+                <option value="400000">Under ₹4.0 Lakhs</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="college-sort-select">Sort By</label>
+              <select id="college-sort-select">
+                <option value="nirf">NIRF Rank (Lower is Best)</option>
+                <option value="placement-desc">Avg Package (High to Low)</option>
+                <option value="fee-asc">Fees (Low to High)</option>
+                <option value="highest-package-desc">Highest Package (High to Low)</option>
+              </select>
+            </div>
+          </div>
+          
+          <!-- Selected filters & Reset option -->
+          <div class="filter-meta-bar">
+            <span class="results-count" id="college-results-count">Showing 0 colleges</span>
+            <button class="text-btn-reset" id="reset-filters-btn">Clear All Filters</button>
+          </div>
+        </div>
+
+        <!-- College Columns Container (Split Top / Average) -->
+        <div class="colleges-split-layout">
+          
+          <!-- Column 1: Top Colleges -->
+          <div class="colleges-column top-colleges-col">
+            <div class="column-header top-header">
+              <div class="column-header-title">
+                <i data-lucide="award" class="header-icon"></i>
+                <h2>Top Engineering Colleges</h2>
+              </div>
+              <span class="count-badge top-badge" id="top-colleges-count">0 Colleges</span>
+            </div>
+            <div class="colleges-grid-vertical" id="top-colleges-list">
+              <!-- Rendered dynamically by JS -->
+            </div>
+          </div>
+
+          <!-- Column 2: Average Colleges -->
+          <div class="colleges-column average-colleges-col">
+            <div class="column-header average-header">
+              <div class="column-header-title">
+                <i data-lucide="star-half" class="header-icon"></i>
+                <h2>Average Engineering Colleges</h2>
+              </div>
+              <span class="count-badge average-badge" id="average-colleges-count">0 Colleges</span>
+            </div>
+            <div class="colleges-grid-vertical" id="average-colleges-list">
+              <!-- Rendered dynamically by JS -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. COMPARE SECTION -->
+    <section id="section-compare" class="spa-section">
+      <div class="section-container">
+        <h1 class="section-title">Compare Engineering Colleges</h1>
+        <p class="section-subtitle">Side-by-side fee, placement, and infrastructure comparison matrix.</p>
+
+        <!-- Branch Selector for comparison -->
+        <div class="compare-branch-selector-wrapper" style="margin-bottom: 24px; display: flex; align-items: center; gap: 12px; background: var(--bg-primary); border: 1px solid var(--border); padding: 12px 20px; border-radius: var(--border-radius-sm); max-width: max-content;">
+          <label for="compare-branch-select" style="font-weight: 700; font-size: 0.9rem; color: var(--text-muted);">Compare Metrics For Branch:</label>
+          <select id="compare-branch-select" style="padding: 8px 16px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg-primary); font-size: 0.9rem; font-weight: 600; outline: none; cursor: pointer; color: var(--text-main);">
+            <option value="overall">Overall / Average (All Branches)</option>
+            <option value="cse">Computer Science (CSE)</option>
+            <option value="aiml">AI & Machine Learning (AIML)</option>
+            <option value="ece">Electronics & Communication (ECE)</option>
+            <option value="me">Mechanical Engineering (ME)</option>
+            <option value="ce">Civil Engineering (CE)</option>
+          </select>
+        </div>
+
+        <!-- Dynamic Compare Dashboard -->
+        <div class="compare-dashboard">
+          
+          <!-- If empty: display helper screen -->
+          <div class="compare-empty-state" id="compare-empty-view">
+            <div class="empty-icon-wrapper">
+              <i data-lucide="git-compare"></i>
+            </div>
+            <h2>No Colleges Selected for Comparison</h2>
+            <p>Go to the colleges directory and check "Add to Compare" on up to 3 colleges to view them side-by-side.</p>
+            <a href="#colleges" class="primary-btn">Browse Colleges</a>
+          </div>
+
+          <!-- If loaded: render matrix -->
+          <div class="compare-table-wrapper" id="compare-table-view" style="display: none;">
+            <table class="compare-table" id="colleges-comparison-matrix">
+              <!-- Dynamic Headers & Comparison rows by JS -->
+            </table>
+            
+            <div class="compare-actions-bar">
+              <button class="outline-btn-danger" id="clear-compare-btn">Clear Comparison Selection</button>
+              <a href="#colleges" class="add-more-link"><i data-lucide="plus"></i> Add Another College</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. REVIEWS SECTION -->
+    <section id="section-reviews" class="spa-section">
+      <div class="section-container">
+        <h1 class="section-title">College Reviews (Fees, Placement, Campus)</h1>
+        <p class="section-subtitle">Authentic testimonials and scorecards shared by actual undergraduate students.</p>
+
+        <div class="reviews-layout">
+          <!-- Left Sidebar: Select College / Rating breakdown -->
+          <aside class="reviews-sidebar">
+            <div class="sidebar-box">
+              <h3>Filter Reviews by College</h3>
+              <div class="select-wrapper">
+                <select id="review-college-filter">
+                  <option value="all">All Colleges</option>
+                  <!-- Populated by JS -->
+                </select>
+              </div>
+            </div>
+
+            <div class="sidebar-box">
+              <h3>Overall Site Rating Scorecard</h3>
+              <div class="aggregate-rating-large">
+                <span class="rating-num">4.6</span>
+                <div class="rating-stars-container">
+                  <i data-lucide="star" class="star-filled"></i>
+                  <i data-lucide="star" class="star-filled"></i>
+                  <i data-lucide="star" class="star-filled"></i>
+                  <i data-lucide="star" class="star-filled"></i>
+                  <i data-lucide="star" class="star-filled-half"></i>
+                </div>
+                <span class="rating-count">Based on 100+ submissions</span>
+              </div>
+
+              <!-- Criteria Breakdown -->
+              <div class="criteria-bar-list">
+                <div class="criteria-item">
+                  <div class="criteria-label">
+                    <span>Academics & Faculty</span>
+                    <span>4.7/5</span>
+                  </div>
+                  <div class="bar-outer"><div class="bar-inner" style="width: 94%;"></div></div>
+                </div>
+
+                <div class="criteria-item">
+                  <div class="criteria-label">
+                    <span>Placements & ROI</span>
+                    <span>4.8/5</span>
+                  </div>
+                  <div class="bar-outer"><div class="bar-inner" style="width: 96%;"></div></div>
+                </div>
+
+                <div class="criteria-item">
+                  <div class="criteria-label">
+                    <span>Campus Infrastructure</span>
+                    <span>4.4/5</span>
+                  </div>
+                  <div class="bar-outer"><div class="bar-inner" style="width: 88%;"></div></div>
+                </div>
+
+                <div class="criteria-item">
+                  <div class="criteria-label">
+                    <span>Student & Fests Life</span>
+                    <span>4.5/5</span>
+                  </div>
+                  <div class="bar-outer"><div class="bar-inner" style="width: 90%;"></div></div>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Right Content: Reviews feed -->
+          <div class="reviews-feed" id="reviews-feed-container">
+            <!-- Rendered dynamically by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXAMS SECTION -->
+    <section id="section-exams" class="spa-section">
+      <div class="section-container">
+        <h1 class="section-title">Entrance Exams Guide</h1>
+        <p class="section-subtitle">Track important dates, eligibility, and links for key engineering exams.</p>
+
+        <!-- Exams Grid -->
+        <div class="exams-grid" id="exams-cards-container">
+          <!-- Rendered dynamically by JS -->
+        </div>
+
+        <!-- Preparation Quick Tips -->
+        <div class="exam-tips-section">
+          <h2>B.Tech Admissions Strategy</h2>
+          <div class="tips-grid">
+            <div class="tip-card">
+              <span class="tip-number">1</span>
+              <h4>Master the JEE Syllabus</h4>
+              <p>NCERT is the absolute foundation for Chemistry. For Mathematics and Physics, emphasize core conceptual application rather than memorizing formulas.</p>
+            </div>
+            <div class="tip-card">
+              <span class="tip-number">2</span>
+              <h4>Prioritize Mock Exams</h4>
+              <p>Speed and time-management are crucial in computer-based tests like BITSAT. Practice online mock exams weekly under strict time settings.</p>
+            </div>
+            <div class="tip-card">
+              <span class="tip-number">3</span>
+              <h4>Check State Counseling Rules</h4>
+              <p>State entrance exams like MHT-CET, WBJEE, or KCET provide direct 85% domicile quota entries into prestigious state government colleges.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ABOUT US SECTION -->
+    <section id="section-about" class="spa-section">
+      <div class="section-container max-w-md">
+        <h1 class="section-title">About Us</h1>
+        <p class="section-subtitle">Empowering future engineers with authentic and data-backed guidance.</p>
+
+        <div class="about-content">
+          <div class="about-card hero-style">
+            <h2>Our Mission</h2>
+            <p>Choosing an engineering college is one of the most critical decisions in a student's career. At <strong>Sinha's btechguide.in</strong>, we aim to eliminate the noise, marketing campaigns, and misleading advertisements by providing clear, unedited, and structured data regarding fees, placements, and real student experiences.</p>
+          </div>
+
+          <div class="about-grid-cols">
+            <div class="about-text-col">
+              <h3>How We Collect Data</h3>
+              <p>We do not copy random data from brochures. Our college reports are constructed using:</p>
+              <ul class="styled-list">
+                <li><i data-lucide="check-circle-2"></i> NIRF Reports filed by individual engineering colleges.</li>
+                <li><i data-lucide="check-circle-2"></i> Verified corporate placement records and college senate sheets.</li>
+                <li><i data-lucide="check-circle-2"></i> Direct surveys completed by verified current engineering undergraduates.</li>
+              </ul>
+              
+              <h3>Our Core Values</h3>
+              <p>We believe in absolute neutrality. We have no sponsored tiers or paid listings. Every college is ranked and listed according to objective metrics (placement average, NIRF standing, and actual student ratings).</p>
+            </div>
+            <div class="about-photo-col">
+              <div class="info-metric-card">
+                <div class="metric-block">
+                  <span class="metric-num">100%</span>
+                  <span class="metric-lbl">Ad-free Listings</span>
+                </div>
+                <div class="metric-block">
+                  <span class="metric-num">10+</span>
+                  <span class="metric-lbl">Major Institutes Verified</span>
+                </div>
+                <div class="metric-block">
+                  <span class="metric-num">2026</span>
+                  <span class="metric-lbl">Updated Database</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT US SECTION -->
+    <section id="section-contact" class="spa-section">
+      <div class="section-container">
+        <h1 class="section-title">Contact Us</h1>
+        <p class="section-subtitle">Have questions or want to update college data? Reach out to us below.</p>
+
+        <div class="contact-grid">
+          <!-- Left: Contact Form -->
+          <div class="contact-card form-card">
+            <h2>Send Us a Message</h2>
+            <p class="card-intro">Fill out this form and our academic guidance team will respond within 24 hours.</p>
+            
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Full Name <span class="required">*</span></label>
+                  <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+                  <span class="error-msg" id="err-name">Name is required.</span>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Email Address <span class="required">*</span></label>
+                  <input type="email" id="contact-email" name="email" placeholder="john@example.com" required>
+                  <span class="error-msg" id="err-email">Provide a valid email address.</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Topic of Enquiry <span class="required">*</span></label>
+                <select id="contact-subject" name="subject" required>
+                  <option value="">Select a topic</option>
+                  <option value="admission">Admission Counseling Question</option>
+                  <option value="data-correction">College Data Update / Correction</option>
+                  <option value="advertising">General Enquiry</option>
+                  <option value="feedback">Feedback / Suggestion</option>
+                </select>
+                <span class="error-msg" id="err-subject">Please select an enquiry topic.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Your Message <span class="required">*</span></label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="Write your query in detail..." required></textarea>
+                <span class="error-msg" id="err-message">Message cannot be empty.</span>
+              </div>
+
+              <button type="submit" class="submit-btn" id="contact-submit-btn">
+                <span>Send Message</span>
+                <i data-lucide="send"></i>
+              </button>
+            </form>
+
+            <!-- Success Alert Overlay -->
+            <div class="form-success-overlay" id="contact-success-box" style="display: none;">
+              <div class="success-icon-badge">
+                <i data-lucide="check"></i>
+              </div>
+              <h3>Thank You!</h3>
+              <p>Your message has been sent successfully. Our support team will get in touch with you shortly.</p>
+              <button class="outline-btn" id="reset-form-success-btn">Send Another Message</button>
+            </div>
+          </div>
+
+          <!-- Right: Frequently Asked Questions Accordion -->
+          <div class="contact-faq-wrapper">
+            <h2>Frequently Asked Questions</h2>
+            <p class="card-intro">Quick answers to typical queries from students and engineering aspirants.</p>
+            
+            <div class="accordion" id="faq-accordion-container">
+              <!-- FAQs rendered dynamically by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Sticky Slide-Up Compare Drawer (Visible when 1+ colleges are checked in directory) -->
+  <div class="compare-drawer" id="comparison-slide-drawer">
+    <div class="drawer-container">
+      <div class="drawer-info">
+        <i data-lucide="git-compare" class="drawer-icon"></i>
+        <div class="drawer-text">
+          <h4>Compare Colleges <span class="badge" id="compare-badge-count">0/3</span></h4>
+          <p id="compare-drawer-names">Select colleges to check details side-by-side.</p>
+        </div>
+      </div>
+      <div class="drawer-actions">
+        <button class="text-btn" id="drawer-clear-btn">Clear All</button>
+        <a href="#compare" class="primary-btn-sm">Compare Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Detailed College Review/Info Modal -->
+  <div class="modal-overlay" id="college-detail-modal" style="display: none;">
+    <div class="modal-card">
+      <button class="modal-close" id="close-modal-btn" aria-label="Close modal">
+        <i data-lucide="x"></i>
+      </button>
+      
+      <div class="modal-header-section">
+        <span class="modal-badge" id="modal-college-type">IIT</span>
+        <h2 id="modal-college-name">Indian Institute of Technology Bombay</h2>
+        <p class="modal-location"><i data-lucide="map-pin"></i> <span id="modal-college-location">Mumbai, Maharashtra</span></p>
+      </div>
+
+      <div class="modal-tabs">
+        <button class="modal-tab active" data-tab="modal-tab-about">About</button>
+        <button class="modal-tab" data-tab="modal-tab-academics">Fees & Placements</button>
+        <button class="modal-tab" data-tab="modal-tab-reviews">Student Reviews</button>
+      </div>
+
+      <div class="modal-body-content">
+        <!-- TAB 1: ABOUT -->
+        <div class="modal-tab-pane active" id="modal-tab-about">
+          <p id="modal-about-text">About content goes here...</p>
+          
+          <div class="modal-metrics-grid">
+            <div class="modal-metric">
+              <span class="label">NIRF Rank</span>
+              <span class="val" id="modal-stat-nirf">#3</span>
+            </div>
+            <div class="modal-metric">
+              <span class="label">Campus Area</span>
+              <span class="val" id="modal-stat-campus">550 Acres</span>
+            </div>
+            <div class="modal-metric">
+              <span class="label">Hostel System</span>
+              <span class="val" id="modal-stat-hostels">17 Hostels</span>
+            </div>
+          </div>
+
+          <div class="modal-specs-wrapper">
+            <h3>Key Facilities & Features</h3>
+            <ul class="specs-tags" id="modal-key-specs-tags">
+              <!-- Rendered dynamically -->
+            </ul>
+          </div>
+        </div>
+
+        <!-- TAB 2: ACADEMICS / FEES / PLACEMENTS -->
+        <div class="modal-tab-pane" id="modal-tab-academics">
+          <div class="modal-table-comparison" style="margin-bottom: 20px;">
+            <div class="modal-detail-row">
+              <div class="label">Overall Annual Course Fees (Base)</div>
+              <div class="val highlight" id="modal-detail-fees">₹2.30 Lakhs / year</div>
+            </div>
+            <div class="modal-detail-row">
+              <div class="label">Overall Average Placement Package</div>
+              <div class="val highlight" id="modal-detail-average">23.5 LPA</div>
+            </div>
+            <div class="modal-detail-row">
+              <div class="label">Overall Highest Placement Package</div>
+              <div class="val highlight" id="modal-detail-highest">168.0 LPA</div>
+            </div>
+          </div>
+
+          <!-- Branch-wise breakdown table -->
+          <div class="modal-branch-table-section" style="margin-bottom: 28px;">
+            <h3 style="font-size: 1.1rem; margin-bottom: 12px; color: var(--text-main);">Branch-wise Fees & Placements</h3>
+            <div style="overflow-x: auto; border: 1px solid var(--border); border-radius: var(--border-radius-sm);">
+              <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.9rem;">
+                <thead>
+                  <tr style="background-color: var(--bg-secondary); border-bottom: 1px solid var(--border); color: var(--text-main);">
+                    <th style="padding: 10px 16px; font-weight: 700;">Branch</th>
+                    <th style="padding: 10px 16px; font-weight: 700;">Annual Fee</th>
+                    <th style="padding: 10px 16px; font-weight: 700;">Avg Package</th>
+                    <th style="padding: 10px 16px; font-weight: 700;">Highest Package</th>
+                    <th style="padding: 10px 16px; font-weight: 700;">Placement Rate</th>
+                  </tr>
+                </thead>
+                <tbody id="modal-branch-breakdown-rows" style="color: var(--text-muted);">
+                  <!-- Rendered dynamically by JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="modal-recruiters-section">
+            <h3>Top Recruiters</h3>
+            <div class="recruiters-grid" id="modal-recruiters-list">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: STUDENT REVIEWS -->
+        <div class="modal-tab-pane" id="modal-tab-reviews">
+          <div class="modal-reviews-list" id="modal-reviews-list-container">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-container">
+        
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <i data-lucide="graduation-cap" class="logo-icon"></i>
+            <span>Sinha's btech<span>guide</span>.in</span>
+          </a>
+          <p class="brand-bio">Empowering B.Tech aspirants with data-driven research, honest comparisons, and direct reviews of India's leading engineering colleges.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="#" aria-label="Youtube"><i data-lucide="youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#colleges">Top Colleges</a></li>
+            <li><a href="#compare">Compare Matrix</a></li>
+            <li><a href="#reviews">Student Reviews</a></li>
+            <li><a href="#exams">Entrance Exams</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h4>Stay Informed</h4>
+          <p>Subscribe to receive counseling updates, exam alerts, and placement statistics directly in your inbox.</p>
+          <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); alert('Newsletter subscribed successfully!'); this.reset();">
+            <input type="email" placeholder="Your email address" required aria-label="Email for newsletter">
+            <button type="submit" aria-label="Subscribe"><i data-lucide="arrow-right"></i></button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="footer-container">
+        <p>&copy; 2026 Sinha's btechguide.in. All rights reserved. Created with absolute objectivity.</p>
+        <p>Disclaimer: NIRF data and Placement metrics are sourced from public filings. Actual packages may vary based on branch specialization and profile.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- App Logic Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
